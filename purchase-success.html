@@ -1,0 +1,57 @@
+<!DOCTYPE html>
+<html lang="uk">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Milehouse | Заявку прийнято</title>
+    <link rel="stylesheet" href="css/style.css">
+    <link rel="stylesheet" href="css/theme.css">
+</head>
+<body>
+    <header class="navbar">
+        <div class="container nav-content">
+            <a href="index.html" class="logo">MILE<span>HOUSE</span></a>
+            <nav class="nav-links" aria-label="Основна навігація">
+                <a href="index.html">Головна</a>
+                <a href="cars.html">Автомобілі</a>
+                <a href="finance.html">Фінансування</a>
+                <a href="about.html">Про нас</a>
+                <a href="contact.html">Контакти</a>
+            </nav>
+            <div class="nav-actions">
+                <a href="favourites.html" class="favourites" aria-label="Збережені">♡</a>
+                <a href="cart.html" class="cart-link" aria-label="Кошик">🛒 <span class="cart-count">0</span></a>
+                <a href="login.html" class="login-btn">Увійти</a>
+            </div>
+        </div>
+    </header>
+
+    <main class="confirmation-page">
+        <div class="container confirmation-layout">
+            <section class="confirmation-message">
+                <span class="confirmation-mark">✓</span>
+                <span class="section-label">Заявку прийнято</span>
+                <h1>Дякуємо. Скоро зв’яжемося з вами</h1>
+                <p>Ми отримали ваші контакти й вибрані автомобілі. Це демонстраційне оформлення, тому жодних коштів не списано.</p>
+                <div class="order-reference">
+                    <span>Номер заявки</span>
+                    <strong id="order-number">CV00000000</strong>
+                </div>
+                <div class="confirmation-actions">
+                    <a href="cars.html" class="btn-primary">Повернутися до каталогу</a>
+                    <a href="index.html" class="text-link">На головну</a>
+                </div>
+            </section>
+            <aside class="confirmation-receipt">
+                <span class="section-label">Ваш вибір</span>
+                <h2>Автомобілі у заявці</h2>
+                <div id="success-cars" class="receipt-cars"></div>
+            </aside>
+        </div>
+    </main>
+
+    <script src="js/main.js"></script>
+    <script src="js/purchase-success.js"></script>
+</body>
+</html>
+

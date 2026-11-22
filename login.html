@@ -1,0 +1,71 @@
+<!DOCTYPE html>
+<html lang="uk">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Milehouse | Увійти</title>
+    <link rel="stylesheet" href="css/style.css">
+    <link rel="stylesheet" href="css/theme.css">
+</head>
+<body>
+    <header class="navbar">
+        <div class="container nav-content">
+            <a href="index.html" class="logo">MILE<span>HOUSE</span></a>
+            <nav class="nav-links" aria-label="Основна навігація">
+                <a href="index.html">Головна</a>
+                <a href="cars.html">Автомобілі</a>
+                <a href="finance.html">Фінансування</a>
+                <a href="about.html">Про нас</a>
+                <a href="contact.html">Контакти</a>
+            </nav>
+            <div class="nav-actions">
+                <a href="favourites.html" class="favourites" aria-label="Обране">♡</a>
+                <a href="cart.html" class="cart-link">Кошик <span class="cart-count">0</span></a>
+            </div>
+        </div>
+    </header>
+
+    <main class="auth-page">
+        <div class="container auth-layout">
+            <section class="auth-visual">
+                <img src="images/cars/audi-rs5/interior.jpg" alt="Інтер'єр Audi RS5">
+                <div class="auth-visual-copy">
+                    <p class="section-label">ПОВЕРНУТИСЯ ДО ВИБОРУ</p>
+                    <h1>Ваші машини залишилися на місці.</h1>
+                    <p>Увійдіть, щоб побачити обране та кошик цього акаунта.</p>
+                </div>
+            </section>
+
+            <section class="auth-form-panel">
+                <div class="auth-heading">
+                    <span class="section-number">01</span>
+                    <p class="section-label">ВХІД</p>
+                    <h2>З поверненням</h2>
+                    <p>Використайте адресу й пароль, з якими реєструвалися на цьому пристрої.</p>
+                </div>
+                <form id="login-form" class="auth-form">
+                    <div class="form-group">
+                        <label for="email">Електронна пошта</label>
+                        <input type="email" id="email" placeholder="name@example.com" autocomplete="email" required>
+                    </div>
+                    <div class="form-group">
+                        <label for="password">Пароль</label>
+                        <input type="password" id="password" placeholder="Ваш пароль" autocomplete="current-password" required>
+                    </div>
+                    <label class="remember" for="remember">
+                        <input type="checkbox" id="remember">
+                        <span>Залишатися в акаунті на цьому пристрої</span>
+                    </label>
+                    <button type="submit" class="login-submit">Увійти</button>
+                    <p id="login-message" class="login-message" aria-live="polite"></p>
+                </form>
+                <p class="auth-switch">Ще немає акаунта? <a href="register.html">Створити</a></p>
+                <p class="auth-note">Дані зберігаються тільки у вашому браузері. Це демонстраційний сайт.</p>
+            </section>
+        </div>
+    </main>
+    <script src="js/main.js"></script>
+    <script src="js/login.js"></script>
+</body>
+</html>
+

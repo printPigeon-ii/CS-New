@@ -1,0 +1,155 @@
+<!DOCTYPE html>
+<html lang="uk">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Milehouse | Автомобіль</title>
+    <link rel="stylesheet" href="css/style.css">
+    <link rel="stylesheet" href="css/car-detail.css">
+    <link rel="stylesheet" href="css/theme.css">
+</head>
+<body>
+    <header class="navbar">
+        <div class="container nav-content">
+            <a href="index.html" class="logo">MILE<span>HOUSE</span></a>
+            <nav class="nav-links" aria-label="Основна навігація">
+                <a href="index.html">Головна</a>
+                <a href="cars.html" class="active">Автомобілі</a>
+                <a href="finance.html">Фінансування</a>
+                <a href="about.html">Про нас</a>
+                <a href="contact.html">Контакти</a>
+            </nav>
+            <div class="nav-actions">
+                <a href="favourites.html" class="favourites" aria-label="Обране">♡</a>
+                <a href="cart.html" class="cart-link">Кошик <span class="cart-count">0</span></a>
+                <a href="login.html" class="login-btn">Увійти</a>
+            </div>
+        </div>
+    </header>
+
+    <div class="breadcrumb-section">
+        <div class="container">
+            <div class="details-back-buttons">
+                <a href="cars.html" class="back-link" id="back-to-cars">← До колекції</a>
+                <a href="favourites.html" class="back-link" id="back-to-favourites" style="display:none">← До обраного</a>
+            </div>
+            <span>/</span><span id="breadcrumb-name">Автомобіль</span>
+        </div>
+    </div>
+
+    <main class="details-page natural-details">
+        <section class="detail-masthead">
+            <div class="container detail-title-grid">
+                <div>
+                    <p class="vehicle-make" id="car-make">BMW</p>
+                    <h1 id="car-name">Завантаження...</h1>
+                    <p class="vehicle-subtitle" id="car-description">Завантажуємо короткий опис.</p>
+                </div>
+                <div class="vehicle-price">
+                    <small>Вартість</small>
+                    <span id="car-price">£0</span>
+                    <p>Демонстраційна сторінка — оплата не проводиться.</p>
+                </div>
+            </div>
+        </section>
+
+        <section class="detail-showcase">
+            <div class="container detail-showcase-grid">
+                <div class="vehicle-gallery">
+                    <div class="main-car-image">
+                        <img id="car-image" src="" alt="">
+                        <button class="gallery-heart heart-button" type="button" aria-label="Додати до обраного">♡</button>
+                        <span id="gallery-badge" class="gallery-badge" style="display:none">Рекомендовано</span>
+                    </div>
+                    <div class="thumbnail-row" aria-label="Інші фотографії">
+                        <button class="thumbnail active" type="button" data-image="images/cars/bmw-m3/front.jpg"><img src="images/cars/bmw-m3/front.jpg" alt="Автомобіль спереду"></button>
+                        <button class="thumbnail" type="button" data-image="images/cars/bmw-m3/rear.jpg"><img src="images/cars/bmw-m3/rear.jpg" alt="Автомобіль ззаду"></button>
+                        <button class="thumbnail" type="button" data-image="images/cars/bmw-m3/side.jpg"><img src="images/cars/bmw-m3/side.jpg" alt="Автомобіль збоку"></button>
+                        <button class="thumbnail" type="button" data-image="images/cars/bmw-m3/interior.jpg"><img src="images/cars/bmw-m3/interior.jpg" alt="Салон автомобіля"></button>
+                    </div>
+                </div>
+
+                <aside class="vehicle-info detail-summary">
+                    <div class="summary-heading"><span>Коротко</span><p>Те, що зазвичай хочеться знати одразу.</p></div>
+                    <div class="quick-specs">
+                        <div class="spec"><span>01</span><div><small>Рік</small><strong id="car-year">—</strong></div></div>
+                        <div class="spec"><span>02</span><div><small>Пробіг</small><strong id="car-mileage">—</strong></div></div>
+                        <div class="spec"><span>03</span><div><small>Пальне</small><strong id="car-fuel">—</strong></div></div>
+                        <div class="spec"><span>04</span><div><small>Коробка</small><strong id="car-transmission">—</strong></div></div>
+                    </div>
+                    <div class="vehicle-actions">
+                        <button id="add-to-cart" class="add-to-cart-button" type="button">Додати до кошика</button>
+                        <button class="favourite-large heart-button" type="button" aria-label="Додати до обраного">♡ Додати до обраного</button>
+                    </div>
+                    <div class="finance-box">
+                        <div><strong>Хочете порахувати платіж?</strong><p>У калькуляторі можна змінити перший внесок і строк.</p></div>
+                        <a href="finance.html">Відкрити калькулятор →</a>
+                    </div>
+                </aside>
+            </div>
+        </section>
+
+        <section class="detail-reading">
+            <div class="container detail-reading-grid">
+                <div class="description-main">
+                    <p class="section-label">ЩО ЦЕ ЗА МАШИНА</p>
+                    <h2>Без рекламних перебільшень</h2>
+                    <p id="long-description">Завантажуємо опис автомобіля.</p>
+                    <p class="demo-note">Це навчальний сайт. Машина та ціна наведені для демонстрації інтерфейсу, а не як реальна пропозиція продажу.</p>
+                </div>
+                <div class="detail-observations">
+                    <div><span>Для міста</span><p>Зверніть увагу на розмір кузова, оглядовість і щоденну витрату пального.</p></div>
+                    <div><span>Для дороги</span><p>Порівняйте посадку, привід і те, наскільки вам потрібен запас потужності.</p></div>
+                    <div><span>Перед рішенням</span><p>Збережіть ще одну модель і поверніться до порівняння пізніше.</p></div>
+                </div>
+            </div>
+        </section>
+
+        <section class="specifications natural-specifications">
+            <div class="container spec-section-grid">
+                <div class="section-title">
+                    <span class="section-number">04</span>
+                    <p class="section-label">ХАРАКТЕРИСТИКИ</p>
+                    <h2>Усі цифри<br>в одному місці</h2>
+                </div>
+                <div class="spec-grid">
+                    <div class="spec-row"><span>Виробник</span><strong id="spec-make">—</strong></div>
+                    <div class="spec-row"><span>Модель</span><strong id="spec-model">—</strong></div>
+                    <div class="spec-row"><span>Рік</span><strong id="spec-year">—</strong></div>
+                    <div class="spec-row"><span>Пробіг</span><strong id="spec-mileage">—</strong></div>
+                    <div class="spec-row"><span>Пальне</span><strong id="spec-fuel">—</strong></div>
+                    <div class="spec-row"><span>Коробка</span><strong id="spec-transmission">—</strong></div>
+                    <div class="spec-row"><span>Двигун</span><strong id="spec-engine">—</strong></div>
+                    <div class="spec-row"><span>Потужність</span><strong id="spec-power">—</strong></div>
+                    <div class="spec-row"><span>Привід</span><strong id="spec-drive">—</strong></div>
+                    <div class="spec-row"><span>Двері</span><strong id="spec-doors">—</strong></div>
+                    <div class="spec-row"><span>Кузов</span><strong id="spec-body">—</strong></div>
+                    <div class="spec-row"><span>Колір</span><strong id="spec-colour">—</strong></div>
+                </div>
+            </div>
+        </section>
+
+        <section class="detail-next-step">
+            <div class="container next-step-grid">
+                <div><p class="section-label">НЕ ПОТРІБНО ВИРІШУВАТИ ОДРАЗУ</p><h2>Залиште машину в обраному або подивіться, як працює оформлення.</h2></div>
+                <a href="purchase.html" class="btn btn-primary">Перейти до оформлення</a>
+            </div>
+        </section>
+    </main>
+
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-brand"><a href="index.html" class="logo">MILE<span>HOUSE</span></a><p>Невелика добірка автомобілів для уважного вибору.</p></div>
+                <div class="footer-column"><h4>Навігація</h4><a href="index.html">Головна</a><a href="cars.html">Автомобілі</a><a href="finance.html">Фінансування</a></div>
+                <div class="footer-column"><h4>Milehouse</h4><a href="about.html">Про нас</a><a href="contact.html">Контакти</a><a href="favourites.html">Обране</a></div>
+                <div class="footer-column"><h4>Допомога</h4><a href="cart.html">Кошик</a><a href="login.html" class="footer-login-link">Увійти</a></div>
+            </div>
+            <div class="footer-bottom"><span>© 2026 Milehouse</span><span>Демонстраційний вебсайт</span></div>
+        </div>
+    </footer>
+    <script src="js/main.js"></script>
+    <script src="js/cars.js"></script>
+</body>
+</html>
+

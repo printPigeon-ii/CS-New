@@ -1,0 +1,132 @@
+<!DOCTYPE html>
+<html lang="uk">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Milehouse | Написати нам</title>
+    <link rel="stylesheet" href="css/style.css">
+    <link rel="stylesheet" href="css/theme.css">
+</head>
+<body>
+    <header class="navbar">
+        <div class="container nav-content">
+            <a href="index.html" class="logo">MILE<span>HOUSE</span></a>
+            <nav class="nav-links" aria-label="Основна навігація">
+                <a href="index.html">Головна</a>
+                <a href="cars.html">Автомобілі</a>
+                <a href="finance.html">Фінансування</a>
+                <a href="about.html">Про нас</a>
+                <a href="contact.html" class="active">Контакти</a>
+            </nav>
+            <div class="nav-actions">
+                <a href="favourites.html" class="favourites" aria-label="Обране">♡</a>
+                <a href="cart.html" class="cart-link">Кошик <span class="cart-count">0</span></a>
+                <a href="login.html" class="login-btn">Увійти</a>
+            </div>
+        </div>
+    </header>
+
+    <main class="contact-page-new">
+        <section class="contact-intro-new">
+            <div class="container contact-intro-grid">
+                <div>
+                    <p class="section-label">ЗВ'ЯЗОК</p>
+                    <h1>Напишіть як є.<br>Без офіційних формулювань.</h1>
+                </div>
+                <p>Помітили помилку, хочете уточнити, як працює сторінка, або просто залишити відгук? Для цього й потрібна форма нижче.</p>
+            </div>
+        </section>
+
+        <section class="contact-main-new">
+            <div class="container contact-main-grid">
+                <aside class="contact-side">
+                    <span class="section-number">01</span>
+                    <p class="section-label">КУДИ ПИСАТИ</p>
+                    <h2>Найпростіше — через форму</h2>
+                    <p>Вона демонстраційна: повідомлення нікуди не надсилається, але ви побачите, як має працювати готовий сценарій.</p>
+                    <dl>
+                        <div><dt>Пошта</dt><dd>hello@milehouse.example</dd></div>
+                        <div><dt>Телефон</dt><dd>+44 0000 000000</dd></div>
+                        <div><dt>Статус</dt><dd>Навчальний проєкт</dd></div>
+                    </dl>
+                </aside>
+
+                <div class="contact-form-box contact-form-new">
+                    <div class="form-heading">
+                        <span>02</span>
+                        <div><p class="section-label">ПОВІДОМЛЕННЯ</p><h2>Про що хочете написати?</h2></div>
+                    </div>
+                    <form id="contact-form">
+                        <div class="contact-form-row">
+                            <div class="contact-field">
+                                <label for="contact-name">Ім'я</label>
+                                <input type="text" id="contact-name" placeholder="Як до вас звертатися" required>
+                            </div>
+                            <div class="contact-field">
+                                <label for="contact-email">Електронна пошта</label>
+                                <input type="email" id="contact-email" placeholder="name@example.com" required>
+                            </div>
+                        </div>
+                        <div class="contact-field">
+                            <label for="contact-subject">Тема</label>
+                            <input type="text" id="contact-subject" placeholder="Коротко, про що повідомлення" required>
+                        </div>
+                        <div class="contact-field">
+                            <label for="contact-message">Повідомлення</label>
+                            <textarea id="contact-message" rows="6" placeholder="Напишіть кілька речень" required></textarea>
+                        </div>
+                        <div class="contact-form-bottom">
+                            <button type="submit" class="contact-submit">Надіслати</button>
+                            <p>Форма не передає особисті дані.</p>
+                        </div>
+                        <p id="contact-success" class="contact-success" aria-live="polite"></p>
+                    </form>
+                </div>
+            </div>
+        </section>
+
+        <section class="contact-questions">
+            <div class="container questions-grid">
+                <div>
+                    <span class="section-number">03</span>
+                    <p class="section-label">КОРОТКІ ВІДПОВІДІ</p>
+                    <h2>Перш ніж писати</h2>
+                </div>
+                <div class="questions-list">
+                    <details open>
+                        <summary>Чи можна купити автомобіль на сайті?</summary>
+                        <p>Ні. Каталог, кошик і оформлення створені для демонстрації інтерфейсу. Реальних автомобілів у продажу немає.</p>
+                    </details>
+                    <details>
+                        <summary>Калькулятор показує справжні умови?</summary>
+                        <p>Ні. Він лише ділить залишок вартості на обраний строк і не враховує відсотки, комісії чи страхування.</p>
+                    </details>
+                    <details>
+                        <summary>Чи зберігається обране?</summary>
+                        <p>Так, у пам'яті вашого браузера. Для кожного демонстраційного акаунта список зберігається окремо.</p>
+                    </details>
+                    <details>
+                        <summary>Куди потрапить повідомлення з форми?</summary>
+                        <p>Нікуди. Після відправлення форма лише показує підтвердження і очищає поля.</p>
+                    </details>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-brand"><a href="index.html" class="logo">MILE<span>HOUSE</span></a><p>Невелика добірка автомобілів для уважного вибору.</p></div>
+                <div class="footer-column"><h4>Навігація</h4><a href="index.html">Головна</a><a href="cars.html">Автомобілі</a><a href="finance.html">Фінансування</a></div>
+                <div class="footer-column"><h4>Milehouse</h4><a href="about.html">Про нас</a><a href="contact.html">Контакти</a><a href="favourites.html">Обране</a></div>
+                <div class="footer-column"><h4>Допомога</h4><a href="cart.html">Кошик</a><a href="login.html" class="footer-login-link">Увійти</a></div>
+            </div>
+            <div class="footer-bottom"><span>© 2026 Milehouse</span><span>Демонстраційний вебсайт</span></div>
+        </div>
+    </footer>
+    <script src="js/main.js"></script>
+    <script src="js/contact.js"></script>
+</body>
+</html>
+

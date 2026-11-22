@@ -1,0 +1,78 @@
+<!DOCTYPE html>
+<html lang="uk">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Milehouse | Оформлення</title>
+    <link rel="stylesheet" href="css/style.css">
+    <link rel="stylesheet" href="css/theme.css">
+</head>
+<body>
+    <header class="navbar">
+        <div class="container nav-content">
+            <a href="index.html" class="logo">MILE<span>HOUSE</span></a>
+            <nav class="nav-links" aria-label="Основна навігація">
+                <a href="index.html">Головна</a>
+                <a href="cars.html">Автомобілі</a>
+                <a href="finance.html">Фінансування</a>
+                <a href="about.html">Про нас</a>
+                <a href="contact.html">Контакти</a>
+            </nav>
+            <div class="nav-actions">
+                <a href="favourites.html" class="favourites" aria-label="Збережені">♡</a>
+                <a href="cart.html" class="cart-link" aria-label="Кошик">🛒 <span id="cart-count" class="cart-count">0</span></a>
+                <a href="login.html" class="login-btn">Увійти</a>
+            </div>
+        </div>
+    </header>
+
+    <main class="checkout-page">
+        <div class="container checkout-layout">
+            <section class="checkout-copy">
+                <span class="section-label">Оформлення</span>
+                <h1>Залиште контакти — решту обговоримо особисто</h1>
+                <p>Після підтвердження ми зв’яжемося з вами, уточнимо деталі та домовимося про перегляд автомобіля.</p>
+                <div class="checkout-total">
+                    <span>Вартість вибраних авто</span>
+                    <strong id="purchase-total">£0</strong>
+                </div>
+                <p class="demo-note">Навчальний проєкт: справжньої оплати на сайті немає.</p>
+            </section>
+            <section class="checkout-form-card">
+                <h2>Як із вами зв’язатися?</h2>
+                <form id="purchase-form">
+                    <div class="form-row">
+                        <div class="form-group">
+                            <label for="first-name">Ім’я</label>
+                            <input id="first-name" type="text" autocomplete="given-name" required>
+                        </div>
+                        <div class="form-group">
+                            <label for="last-name">Прізвище</label>
+                            <input id="last-name" type="text" autocomplete="family-name" required>
+                        </div>
+                    </div>
+                    <div class="form-group">
+                        <label for="purchase-email">Email</label>
+                        <input id="purchase-email" type="email" autocomplete="email" required>
+                    </div>
+                    <div class="form-group">
+                        <label for="phone">Телефон</label>
+                        <input id="phone" type="tel" autocomplete="tel" required>
+                    </div>
+                    <div class="form-group">
+                        <label for="address">Місто або адреса</label>
+                        <input id="address" type="text" autocomplete="street-address" required>
+                    </div>
+                    <p id="purchase-message" class="form-message" aria-live="polite"></p>
+                    <button type="submit" class="btn-primary checkout-submit">Підтвердити заявку</button>
+                </form>
+            </section>
+        </div>
+    </main>
+
+    <script src="js/cars.js"></script>
+    <script src="js/main.js"></script>
+    <script src="js/purchase.js"></script>
+</body>
+</html>
+

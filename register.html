@@ -1,0 +1,77 @@
+<!DOCTYPE html>
+<html lang="uk">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Milehouse | Створити акаунт</title>
+    <link rel="stylesheet" href="css/style.css">
+    <link rel="stylesheet" href="css/theme.css">
+</head>
+<body>
+    <header class="navbar">
+        <div class="container nav-content">
+            <a href="index.html" class="logo">MILE<span>HOUSE</span></a>
+            <nav class="nav-links" aria-label="Основна навігація">
+                <a href="index.html">Головна</a>
+                <a href="cars.html">Автомобілі</a>
+                <a href="finance.html">Фінансування</a>
+                <a href="about.html">Про нас</a>
+                <a href="contact.html">Контакти</a>
+            </nav>
+            <div class="nav-actions">
+                <a href="favourites.html" class="favourites" aria-label="Обране">♡</a>
+                <a href="cart.html" class="cart-link">Кошик <span class="cart-count">0</span></a>
+            </div>
+        </div>
+    </header>
+
+    <main class="auth-page">
+        <div class="container auth-layout auth-layout-reversed">
+            <section class="auth-form-panel">
+                <div class="auth-heading">
+                    <span class="section-number">01</span>
+                    <p class="section-label">НОВИЙ АКАУНТ</p>
+                    <h1>Зберігайте те, що сподобалося</h1>
+                    <p>Акаунт потрібен лише для окремого списку обраного та кошика.</p>
+                </div>
+                <form id="register-form" class="auth-form">
+                    <div class="form-group">
+                        <label for="name">Ім'я</label>
+                        <input type="text" id="name" placeholder="Як до вас звертатися" autocomplete="name" required>
+                    </div>
+                    <div class="form-group">
+                        <label for="register-email">Електронна пошта</label>
+                        <input type="email" id="register-email" placeholder="name@example.com" autocomplete="email" required>
+                    </div>
+                    <div class="auth-form-row">
+                        <div class="form-group">
+                            <label for="register-password">Пароль</label>
+                            <input type="password" id="register-password" placeholder="Придумайте пароль" autocomplete="new-password" required>
+                        </div>
+                        <div class="form-group">
+                            <label for="confirm-password">Ще раз</label>
+                            <input type="password" id="confirm-password" placeholder="Повторіть пароль" autocomplete="new-password" required>
+                        </div>
+                    </div>
+                    <button type="submit" class="login-submit">Створити акаунт</button>
+                    <p id="register-message" class="login-message" aria-live="polite"></p>
+                </form>
+                <p class="auth-switch">Вже реєструвалися? <a href="login.html">Увійти</a></p>
+                <p class="auth-note">Не використовуйте справжній важливий пароль — це навчальний проєкт із локальним збереженням.</p>
+            </section>
+
+            <section class="auth-visual">
+                <img src="images/cars/bmw-m3/interior.jpg" alt="Інтер'єр BMW M3">
+                <div class="auth-visual-copy">
+                    <p class="section-label">БЕЗ ЗАЙВИХ ДАНИХ</p>
+                    <h2>Ім'я, пошта й пароль. Більше нічого.</h2>
+                    <p>Після реєстрації можна одразу повернутися до колекції.</p>
+                </div>
+            </section>
+        </div>
+    </main>
+    <script src="js/main.js"></script>
+    <script src="js/login.js"></script>
+</body>
+</html>
+

@@ -1,0 +1,199 @@
+<!DOCTYPE html>
+<html lang="uk">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Milehouse | Вживані автомобілі</title>
+    <link rel="stylesheet" href="css/style.css">
+    <link rel="stylesheet" href="css/theme.css">
+</head>
+<body>
+    <header class="navbar">
+        <div class="container nav-content">
+            <a href="index.html" class="logo">MILE<span>HOUSE</span></a>
+            <nav class="nav-links" aria-label="Основна навігація">
+                <a href="index.html" class="active">Головна</a>
+                <a href="cars.html">Автомобілі</a>
+                <a href="finance.html">Фінансування</a>
+                <a href="about.html">Про нас</a>
+                <a href="contact.html">Контакти</a>
+            </nav>
+            <div class="nav-actions">
+                <a href="favourites.html" class="favourites" aria-label="Обране">♡</a>
+                <a href="cart.html" class="cart-link" aria-label="Кошик">Кошик <span class="cart-count">0</span></a>
+                <a href="login.html" class="login-btn">Увійти</a>
+            </div>
+        </div>
+    </header>
+
+    <main>
+        <section class="home-intro">
+            <div class="container intro-grid">
+                <div class="intro-copy">
+                    <p class="section-label">АВТОМОБІЛІ В НАЯВНОСТІ</p>
+                    <h1>Машини на щодень.<br><em>І кілька — для настрою.</em></h1>
+                    <p class="intro-text">
+                        Від Toyota Yaris за £7 тисяч до Porsche Macan і BMW M3.
+                        Дивіться фото, відсіюйте зайве фільтрами й зберігайте нормальні варіанти.
+                    </p>
+                    <div class="intro-actions">
+                        <a href="cars.html" class="btn btn-primary">Подивитися, що є</a>
+                        <a href="#featured" class="text-link">Три різні варіанти <span>↘</span></a>
+                    </div>
+                    <div class="intro-facts" aria-label="Коротко про автомобілі">
+                        <div><strong>16</strong><span>машин у каталозі</span></div>
+                        <div><strong>£6 450</strong><span>найнижча ціна</span></div>
+                        <div><strong>2012–24</strong><span>роки випуску</span></div>
+                    </div>
+                </div>
+                <div class="intro-visual">
+                    <img src="images/cars/ford-focus/main.webp" alt="Ford Focus на звичайній стоянці">
+                    <div class="spotlight-card">
+                        <div><span>Недорогий варіант</span><strong>Ford Focus · £6 450</strong></div>
+                        <a href="car-details.html?id=13" aria-label="Переглянути Ford Focus">→</a>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <section class="quick-search" aria-labelledby="search-title">
+            <div class="container search-layout">
+                <div class="search-intro">
+                    <span>01</span>
+                    <div><h2 id="search-title">З чого почнемо?</h2><p>Виберіть кузов, марку або просто вкажіть бюджет.</p></div>
+                </div>
+                <form class="car-search" action="cars.html">
+                    <div class="search-field">
+                        <label for="make">Виробник</label>
+                        <select id="make" name="make">
+                            <option value="">Усі виробники</option>
+                            <option value="FORD">Ford</option>
+                            <option value="TOYOTA">Toyota</option>
+                            <option value="VOLVO">Volvo</option>
+                            <option value="ŠKODA">Škoda</option>
+                            <option value="DACIA">Dacia</option>
+                            <option value="HYUNDAI">Hyundai</option>
+                            <option value="MAZDA">Mazda</option>
+                            <option value="PORSCHE">Porsche</option>
+                            <option value="LAND ROVER">Land Rover</option>
+                            <option value="BMW">BMW</option>
+                            <option value="AUDI">Audi</option>
+                            <option value="MERCEDES-BENZ">Mercedes-Benz</option>
+                            <option value="VOLKSWAGEN">Volkswagen</option>
+                        </select>
+                    </div>
+                    <div class="search-field">
+                        <label for="body">Кузов</label>
+                        <select id="body" name="body">
+                            <option value="">Будь-який</option>
+                            <option value="Хетчбек">Хетчбек</option>
+                            <option value="Седан">Седан</option>
+                            <option value="Універсал">Універсал</option>
+                            <option value="Кросовер">Кросовер</option>
+                            <option value="Купе">Купе</option>
+                        </select>
+                    </div>
+                    <div class="search-field">
+                        <label for="price">Бюджет</label>
+                        <select id="price" name="price">
+                            <option value="">Будь-яка ціна</option>
+                            <option value="10000">До £10 000</option>
+                            <option value="20000">До £20 000</option>
+                            <option value="35000">До £35 000</option>
+                            <option value="50000">До £50 000</option>
+                        </select>
+                    </div>
+                    <button type="submit" class="search-button">Показати</button>
+                </form>
+            </div>
+        </section>
+
+        <section class="editorial-collection" id="featured">
+            <div class="container">
+                <div class="editorial-heading">
+                    <div><span class="section-number">02</span><p class="section-label">ТРИ РІЗНІ ЗАДАЧІ</p></div>
+                    <h2>Для сім’ї, міста<br>або вільного вечора.</h2>
+                    <a href="cars.html" class="text-link">Усі автомобілі <span>→</span></a>
+                </div>
+                <div class="collection-layout">
+                    <article class="featured-card lead-car">
+                        <div class="car-image">
+                            <img src="images/cars/volvo-v60/main.webp" alt="Volvo V60 Cross Country">
+                            <button class="heart-button" type="button" data-car-id="8" aria-label="Додати Volvo V60 до обраного">♡</button>
+                        </div>
+                        <div class="lead-car-copy">
+                            <div><p class="car-make">VOLVO · 2021</p><h3>V60 Cross Country</h3><p>Великий багажник, повний привід і нормальний комфорт на трасі.</p></div>
+                            <div class="lead-car-bottom"><strong>£31,750</strong><a href="car-details.html?id=8">Детальніше →</a></div>
+                        </div>
+                    </article>
+                    <div class="compact-cars">
+                        <article class="featured-card compact-car">
+                            <div class="car-image">
+                                <img src="images/cars/toyota-yaris/main.webp" alt="Toyota Yaris">
+                                <button class="heart-button" type="button" data-car-id="15" aria-label="Додати Toyota Yaris до обраного">♡</button>
+                            </div>
+                            <div class="compact-car-copy">
+                                <p class="car-make">TOYOTA · 2012</p><h3>Yaris 1.33 Active</h3>
+                                <div><strong>£7,250</strong><a href="car-details.html?id=15">Переглянути →</a></div>
+                            </div>
+                        </article>
+                        <article class="featured-card compact-car">
+                            <div class="car-image">
+                                <img src="images/cars/mazda-mx5/main.webp" alt="Mazda MX-5">
+                                <button class="heart-button" type="button" data-car-id="9" aria-label="Додати Mazda MX-5 до обраного">♡</button>
+                            </div>
+                            <div class="compact-car-copy">
+                                <p class="car-make">MAZDA · 2022</p><h3>MX-5 Sport</h3>
+                                <div><strong>£24,400</strong><a href="car-details.html?id=9">Переглянути →</a></div>
+                            </div>
+                        </article>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <section class="choice-guide">
+            <div class="container guide-layout">
+                <div class="guide-note">
+                    <span class="section-number">03</span>
+                    <p class="section-label">ПЕРЕД ПЕРЕГЛЯДОМ</p>
+                    <h2>Три речі, які варто перевірити заздалегідь.</h2>
+                    <p>Ціна в оголошенні — тільки початок. Старій машині може знадобитися обслуговування одразу після покупки, а великій — дорожча страховка.</p>
+                </div>
+                <ol class="choice-steps">
+                    <li><span>01</span><div><h3>Пробіг і вік</h3><p>100 тисяч кілометрів не вирок, якщо машину нормально обслуговували.</p></div></li>
+                    <li><span>02</span><div><h3>Витрати після покупки</h3><p>Закладіть гроші на перше ТО, шини, податок і страхування.</p></div></li>
+                    <li><span>03</span><div><h3>Ваш звичайний маршрут</h3><p>Для коротких міських поїздок дизель може бути гіршим вибором за простий бензиновий мотор.</p></div></li>
+                </ol>
+            </div>
+        </section>
+
+        <section class="closing-story">
+            <div class="container closing-layout">
+                <div class="closing-image"><img src="images/cars/dacia-duster/main.webp" alt="Dacia Duster біля майстерні"></div>
+                <div class="closing-copy">
+                    <p class="section-label">ДИВИТИСЯ БЕЗ ПОСПІХУ</p>
+                    <h2>Не обов’язково починати з найдорожчого.</h2>
+                    <p>У каталозі є машини від £6 450. Відфільтруйте їх за кузовом, приводом, коробкою або потужністю.</p>
+                    <a href="cars.html" class="btn btn-primary">Перейти до каталогу</a>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-brand"><a href="index.html" class="logo">MILE<span>HOUSE</span></a><p>Невелика добірка автомобілів для тих, хто хоче обирати уважно, без поспіху і зайвого шуму.</p></div>
+                <div class="footer-column"><h4>Навігація</h4><a href="index.html">Головна</a><a href="cars.html">Автомобілі</a><a href="finance.html">Фінансування</a></div>
+                <div class="footer-column"><h4>Milehouse</h4><a href="about.html">Про нас</a><a href="contact.html">Контакти</a><a href="favourites.html">Обране</a></div>
+                <div class="footer-column"><h4>Допомога</h4><a href="cart.html">Кошик</a><a href="login.html" class="footer-login-link">Увійти</a></div>
+            </div>
+            <div class="footer-bottom"><span>© 2026 Milehouse</span><span>Демонстраційний вебсайт</span></div>
+        </div>
+    </footer>
+    <script src="js/cars.js"></script>
+    <script src="js/main.js"></script>
+</body>
+</html>
+
