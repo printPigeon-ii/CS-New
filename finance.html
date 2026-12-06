@@ -1,126 +1,165 @@
-<!DOCTYPE html>
+<!doctype html>
 <html lang="uk">
-<head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Milehouse | Розрахунок платежу</title>
-    <link rel="stylesheet" href="css/style.css">
-    <link rel="stylesheet" href="css/theme.css">
-</head>
-<body>
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <link rel="icon" href="images/favicon.svg" type="image/svg+xml" />
+    <title>Авто з пробігом | Розрахунок платежу</title>
+    <link rel="stylesheet" href="css/style.css" />
+    <link rel="stylesheet" href="css/theme.css" />
+    <link rel="stylesheet" href="css/natural.css?v=6" />
+  </head>
+  <body>
     <header class="navbar">
-        <div class="container nav-content">
-            <a href="index.html" class="logo">MILE<span>HOUSE</span></a>
-            <nav class="nav-links" aria-label="Основна навігація">
-                <a href="index.html">Головна</a>
-                <a href="cars.html">Автомобілі</a>
-                <a href="finance.html" class="active">Фінансування</a>
-                <a href="about.html">Про нас</a>
-                <a href="contact.html">Контакти</a>
-            </nav>
-            <div class="nav-actions">
-                <a href="favourites.html" class="favourites" aria-label="Обране">♡</a>
-                <a href="cart.html" class="cart-link">Кошик <span class="cart-count">0</span></a>
-                <a href="login.html" class="login-btn">Увійти</a>
-            </div>
+      <div class="container nav-content">
+        <a href="index.html" class="logo">АВТО З ПРОБІГОМ</a>
+        <nav class="nav-links" aria-label="Основна навігація">
+          <a href="index.html">Головна</a>
+          <a href="cars.html">Автомобілі</a>
+          <a href="finance.html" class="active">Фінансування</a>
+          <a href="about.html">Про нас</a>
+          <a href="contact.html">Контакти</a>
+        </nav>
+        <div class="nav-actions">
+          <a href="favourites.html" class="favourites" aria-label="Обране">♡</a>
+          <a href="cart.html" class="cart-link">Кошик <span class="cart-count">0</span></a>
+          <a href="login.html" class="login-btn">Увійти</a>
         </div>
+      </div>
     </header>
 
     <main class="finance-page-new">
-        <section class="finance-intro-new">
-            <div class="container finance-intro-grid">
-                <div>
-                    <p class="section-label">СПОЧАТКУ — ПРОСТИЙ РОЗРАХУНОК</p>
-                    <h1>Скільки це буде на місяць?</h1>
-                </div>
-                <div>
-                    <p>Вкажіть вартість машини, перший внесок і строк. Калькулятор просто поділить залишок на кількість місяців — без прихованих формул і дрібного шрифту.</p>
-                    <span>Це приклад, а не банківська пропозиція</span>
-                </div>
-            </div>
-        </section>
+      <section class="finance-intro-new">
+        <div class="container finance-intro-grid">
+          <div>
+            <p class="section-label">Калькулятор платежу</p>
+            <h1>Розрахунок щомісячного платежу</h1>
+          </div>
+          <div>
+            <p>
+              Вкажіть вартість машини, перший внесок і строк. Калькулятор поділить залишок на кількість місяців.
+              Відсотки та комісії не враховуються.
+            </p>
+            <span>Орієнтовний розрахунок</span>
+          </div>
+        </div>
+      </section>
 
-        <section class="finance-calculator-new">
-            <div class="container calculator-shell">
-                <div class="calculator-context">
-                    <span class="section-number">01</span>
-                    <p class="section-label">КАЛЬКУЛЯТОР</p>
-                    <h2>Спробуйте різні варіанти</h2>
-                    <p>Збільште перший внесок або змініть строк і подивіться, як зміниться щомісячна сума.</p>
-                    <div class="calculator-hint">
-                        <strong>Що враховано?</strong>
-                        <span>Лише вартість машини, внесок і кількість місяців.</span>
-                    </div>
-                </div>
-                <div class="calculator-box calculator-box-new">
-                    <div class="calculator-form">
-                        <div class="calculator-field">
-                            <label for="car-price">Вартість автомобіля, £</label>
-                            <input type="number" id="car-price" value="45000" min="1000">
-                        </div>
-                        <div class="calculator-field">
-                            <label for="deposit">Перший внесок, £</label>
-                            <input type="number" id="deposit" value="5000" min="0">
-                        </div>
-                        <div class="calculator-field">
-                            <label for="term">Строк</label>
-                            <select id="term">
-                                <option value="12">12 місяців</option>
-                                <option value="24">24 місяці</option>
-                                <option value="36" selected>36 місяців</option>
-                                <option value="48">48 місяців</option>
-                                <option value="60">60 місяців</option>
-                            </select>
-                        </div>
-                        <button type="button" id="calculate-button" class="calculate-button">Перерахувати</button>
-                    </div>
-                    <div class="calculator-result">
-                        <p>Приблизно на місяць</p>
-                        <strong id="monthly-payment">£0</strong>
-                        <span>без відсотків і додаткових платежів</span>
-                        <div class="result-line"></div>
-                        <p class="result-note">Результат потрібен лише для знайомства з інтерфейсом. Реальні умови фінансування завжди залежать від конкретної пропозиції.</p>
-                    </div>
-                </div>
+      <section class="finance-calculator-new">
+        <div class="container calculator-shell">
+          <div class="calculator-context">
+            <p class="section-label">Введіть дані</p>
+            <h2>Вкажіть свої суми</h2>
+            <p>Збільште перший внесок або змініть строк і подивіться, як зміниться щомісячна сума.</p>
+            <div class="calculator-hint">
+              <strong>Що враховано?</strong>
+              <span>Лише вартість машини, внесок і кількість місяців.</span>
             </div>
-        </section>
+          </div>
+          <div class="calculator-box calculator-box-new">
+            <div class="calculator-form">
+              <div class="calculator-field">
+                <label for="car-price">Вартість автомобіля, £</label>
+                <input type="number" id="car-price" value="45000" min="1000" />
+              </div>
+              <div class="calculator-field">
+                <label for="deposit">Перший внесок, £</label>
+                <input type="number" id="deposit" value="5000" min="0" />
+              </div>
+              <div class="calculator-field">
+                <label for="term">Строк</label>
+                <select id="term">
+                  <option value="12">12 місяців</option>
+                  <option value="24">24 місяці</option>
+                  <option value="36" selected>36 місяців</option>
+                  <option value="48">48 місяців</option>
+                  <option value="60">60 місяців</option>
+                </select>
+              </div>
+              <button type="button" id="calculate-button" class="calculate-button">Перерахувати</button>
+              <p id="calculator-error" class="calculator-error" aria-live="polite"></p>
+            </div>
+            <div class="calculator-result">
+              <p>Приблизно на місяць</p>
+              <strong id="monthly-payment">£0</strong>
+              <span>без відсотків і додаткових платежів</span>
+              <div class="result-line"></div>
+              <p class="result-note">
+                Результат потрібен лише для знайомства з інтерфейсом. Реальні умови фінансування завжди залежать від
+                конкретної пропозиції.
+              </p>
+            </div>
+          </div>
+        </div>
+      </section>
 
-        <section class="finance-explained">
-            <div class="container finance-explained-grid">
-                <div>
-                    <span class="section-number">02</span>
-                    <p class="section-label">ЯК ЧИТАТИ РЕЗУЛЬТАТ</p>
-                    <h2>Одна цифра — ще не вся картина</h2>
-                </div>
-                <ol>
-                    <li><span>01</span><div><h3>Перевірте комфортну суму</h3><p>Платіж не повинен змушувати відкладати всі інші плани.</p></div></li>
-                    <li><span>02</span><div><h3>Не забувайте про утримання</h3><p>Пальне, страхування й обслуговування не входять у цей розрахунок.</p></div></li>
-                    <li><span>03</span><div><h3>Порівняйте іншу машину</h3><p>Різниця в ціні відчувається інакше, якщо розкласти її на місяці.</p></div></li>
-                </ol>
-            </div>
-        </section>
+      <section class="finance-explained">
+        <div class="container finance-explained-grid">
+          <div>
+            <p class="section-label">Про результат</p>
+            <h2>Що не враховує розрахунок</h2>
+          </div>
+          <ol>
+            <li>
+              <span>01</span>
+              <div>
+                <h3>Перевірте комфортну суму</h3>
+                <p>Платіж не повинен змушувати відкладати всі інші плани.</p>
+              </div>
+            </li>
+            <li>
+              <span>02</span>
+              <div>
+                <h3>Не забувайте про утримання</h3>
+                <p>Пальне, страхування й обслуговування не входять у цей розрахунок.</p>
+              </div>
+            </li>
+            <li>
+              <span>03</span>
+              <div>
+                <h3>Порівняйте іншу машину</h3>
+                <p>Різниця в ціні відчувається інакше, якщо розкласти її на місяці.</p>
+              </div>
+            </li>
+          </ol>
+        </div>
+      </section>
 
-        <section class="finance-next">
-            <div class="container next-step-grid">
-                <div><p class="section-label">ПОВЕРНУТИСЯ ДО ВИБОРУ</p><h2>Тепер можна подивитися, які машини вкладаються у ваш орієнтир.</h2></div>
-                <a href="cars.html" class="btn btn-primary">Відкрити каталог</a>
-            </div>
-        </section>
+      <section class="finance-next">
+        <div class="container next-step-grid">
+          <div>
+            <p class="section-label">Каталог</p>
+            <h2>Перегляньте автомобілі у своєму ціновому діапазоні</h2>
+          </div>
+          <a href="cars.html" class="btn btn-primary">Відкрити каталог</a>
+        </div>
+      </section>
     </main>
 
     <footer class="footer">
-        <div class="container">
-            <div class="footer-content">
-                <div class="footer-brand"><a href="index.html" class="logo">MILE<span>HOUSE</span></a><p>Невелика добірка автомобілів для уважного вибору.</p></div>
-                <div class="footer-column"><h4>Навігація</h4><a href="index.html">Головна</a><a href="cars.html">Автомобілі</a><a href="finance.html">Фінансування</a></div>
-                <div class="footer-column"><h4>Milehouse</h4><a href="about.html">Про нас</a><a href="contact.html">Контакти</a><a href="favourites.html">Обране</a></div>
-                <div class="footer-column"><h4>Допомога</h4><a href="cart.html">Кошик</a><a href="login.html" class="footer-login-link">Увійти</a></div>
-            </div>
-            <div class="footer-bottom"><span>© 2026 Milehouse</span><span>Демонстраційний вебсайт</span></div>
+      <div class="container">
+        <div class="footer-content">
+          <div class="footer-brand">
+            <a href="index.html" class="logo">АВТО З ПРОБІГОМ</a>
+            <p>Автомобілі різного віку й бюджету.</p>
+          </div>
+          <div class="footer-column">
+            <h4>Навігація</h4>
+            <a href="index.html">Головна</a><a href="cars.html">Автомобілі</a><a href="finance.html">Фінансування</a>
+          </div>
+          <div class="footer-column">
+            <h4>Авто з пробігом</h4>
+            <a href="about.html">Про нас</a><a href="contact.html">Контакти</a><a href="favourites.html">Обране</a>
+          </div>
+          <div class="footer-column">
+            <h4>Допомога</h4>
+            <a href="cart.html">Кошик</a><a href="login.html" class="footer-login-link">Увійти</a>
+          </div>
         </div>
+        <div class="footer-bottom"><span>© 2026 Авто з пробігом</span><span>Демонстраційний вебсайт</span></div>
+      </div>
     </footer>
     <script src="js/main.js"></script>
-    <script src="js/finance.js"></script>
-</body>
+    <script src="js/finance.js?v=5"></script>
+  </body>
 </html>
-

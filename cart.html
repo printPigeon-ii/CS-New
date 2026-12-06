@@ -1,74 +1,99 @@
-<!DOCTYPE html>
+<!doctype html>
 <html lang="uk">
-<head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Milehouse | Кошик</title>
-    <link rel="stylesheet" href="css/style.css">
-    <link rel="stylesheet" href="css/theme.css">
-</head>
-<body>
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <link rel="icon" href="images/favicon.svg" type="image/svg+xml" />
+    <title>Авто з пробігом | Кошик</title>
+    <link rel="stylesheet" href="css/style.css" />
+    <link rel="stylesheet" href="css/theme.css" />
+    <link rel="stylesheet" href="css/natural.css?v=6" />
+  </head>
+  <body>
     <header class="navbar">
-        <div class="container nav-content">
-            <a href="index.html" class="logo">MILE<span>HOUSE</span></a>
-            <nav class="nav-links" aria-label="Основна навігація">
-                <a href="index.html">Головна</a>
-                <a href="cars.html">Автомобілі</a>
-                <a href="finance.html">Фінансування</a>
-                <a href="about.html">Про нас</a>
-                <a href="contact.html">Контакти</a>
-            </nav>
-            <div class="nav-actions">
-                <a href="favourites.html" class="favourites" aria-label="Збережені">♡</a>
-                <a href="cart.html" class="cart-link" aria-label="Кошик">🛒 <span id="cart-count" class="cart-count">0</span></a>
-                <a href="login.html" class="login-btn">Увійти</a>
-            </div>
+      <div class="container nav-content">
+        <a href="index.html" class="logo">АВТО З ПРОБІГОМ</a>
+        <nav class="nav-links" aria-label="Основна навігація">
+          <a href="index.html">Головна</a>
+          <a href="cars.html">Автомобілі</a>
+          <a href="finance.html">Фінансування</a>
+          <a href="about.html">Про нас</a>
+          <a href="contact.html">Контакти</a>
+        </nav>
+        <div class="nav-actions">
+          <a href="favourites.html" class="favourites" aria-label="Збережені">♡</a>
+          <a href="cart.html" class="cart-link">Кошик <span id="cart-count" class="cart-count">0</span></a>
+          <a href="login.html" class="login-btn">Увійти</a>
         </div>
+      </div>
     </header>
 
     <main class="basket-page">
-        <section class="basket-heading">
-            <div class="container">
-                <span class="section-label">Наступний крок</span>
-                <div class="basket-title-row">
-                    <h1>Ваш вибір</h1>
-                    <p id="cart-subtitle">0 автомобілів</p>
-                </div>
-            </div>
-        </section>
-        <section class="basket-body">
-            <div class="container">
-                <div id="empty-cart" class="empty-state">
-                    <span>Кошик порожній</span>
-                    <h2>Знайдімо автомобіль, який вам підійде</h2>
-                    <p>Додайте його з каталогу, а тут зможете ще раз усе перевірити перед оформленням.</p>
-                    <a href="cars.html" class="btn-primary">Переглянути автомобілі</a>
-                </div>
-                <div id="cart-content" class="basket-layout">
-                    <div id="cart-items" class="basket-items"></div>
-                    <aside class="basket-summary">
-                        <span class="section-label">Підсумок</span>
-                        <h2>До оформлення</h2>
-                        <div class="summary-line">
-                            <span>Автомобілі</span>
-                            <strong id="summary-count">0</strong>
-                        </div>
-                        <div class="summary-total">
-                            <span>Загальна вартість</span>
-                            <strong id="cart-total">£0</strong>
-                        </div>
-                        <p>Це демонстраційний сайт: оплата не списується.</p>
-                        <button id="checkout-button" class="btn-primary" type="button">Продовжити</button>
-                        <button id="clear-cart" class="text-button" type="button">Очистити кошик</button>
-                    </aside>
-                </div>
-            </div>
-        </section>
+      <section class="basket-heading">
+        <div class="container">
+          <span class="section-label">Кошик</span>
+          <div class="basket-title-row">
+            <h1>Автомобілі в кошику</h1>
+            <p id="cart-subtitle">0 автомобілів</p>
+          </div>
+        </div>
+      </section>
+      <section class="basket-body">
+        <div class="container">
+          <div id="empty-cart" class="empty-state">
+            <span>Кошик порожній</span>
+            <h2>У кошику поки порожньо</h2>
+            <p>Додайте автомобіль із каталогу. Перед оформленням його можна буде ще раз перевірити тут.</p>
+            <a href="cars.html" class="btn-primary">Переглянути автомобілі</a>
+          </div>
+          <div id="cart-content" class="basket-layout">
+            <div id="cart-items" class="basket-items"></div>
+            <aside class="basket-summary">
+              <span class="section-label">Підсумок</span>
+              <h2>До оформлення</h2>
+              <div class="summary-line">
+                <span>Автомобілі</span>
+                <strong id="summary-count">0</strong>
+              </div>
+              <div class="summary-total">
+                <span>Загальна вартість</span>
+                <strong id="cart-total">£0</strong>
+              </div>
+              <p>Це демонстраційний сайт: оплата не списується.</p>
+              <button id="checkout-button" class="btn-primary" type="button">Продовжити</button>
+              <button id="clear-cart" class="text-button" type="button">Очистити кошик</button>
+            </aside>
+          </div>
+        </div>
+      </section>
     </main>
 
-    <script src="js/cars.js"></script>
+    <footer class="footer">
+      <div class="container">
+        <div class="footer-content">
+          <div class="footer-brand">
+            <a href="index.html" class="logo">АВТО З ПРОБІГОМ</a>
+            <p>Автомобілі різного віку й бюджету.</p>
+          </div>
+          <div class="footer-column">
+            <h4>Навігація</h4>
+            <a href="index.html">Головна</a><a href="cars.html">Автомобілі</a><a href="finance.html">Фінансування</a>
+          </div>
+          <div class="footer-column">
+            <h4>Авто з пробігом</h4>
+            <a href="about.html">Про нас</a><a href="contact.html">Контакти</a><a href="favourites.html">Збережені</a>
+          </div>
+          <div class="footer-column">
+            <h4>Покупцеві</h4>
+            <a href="cart.html">Кошик</a><a href="login.html" class="footer-login-link">Увійти</a>
+          </div>
+        </div>
+        <div class="footer-bottom"><span>© 2026 Авто з пробігом</span><span>Демонстраційний вебсайт</span></div>
+      </div>
+    </footer>
+
+    <script src="js/cars.js?v=5"></script>
     <script src="js/main.js"></script>
     <script src="js/cart.js"></script>
-</body>
+  </body>
 </html>
-

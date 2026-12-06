@@ -1,60 +1,85 @@
-<!DOCTYPE html>
+<!doctype html>
 <html lang="uk">
-<head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Milehouse | Збережені автомобілі</title>
-    <link rel="stylesheet" href="css/style.css">
-    <link rel="stylesheet" href="css/theme.css">
-</head>
-<body>
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <link rel="icon" href="images/favicon.svg" type="image/svg+xml" />
+    <title>Авто з пробігом | Збережені автомобілі</title>
+    <link rel="stylesheet" href="css/style.css" />
+    <link rel="stylesheet" href="css/theme.css" />
+    <link rel="stylesheet" href="css/natural.css?v=6" />
+  </head>
+  <body>
     <header class="navbar">
-        <div class="container nav-content">
-            <a href="index.html" class="logo">MILE<span>HOUSE</span></a>
-            <nav class="nav-links" aria-label="Основна навігація">
-                <a href="index.html">Головна</a>
-                <a href="cars.html">Автомобілі</a>
-                <a href="finance.html">Фінансування</a>
-                <a href="about.html">Про нас</a>
-                <a href="contact.html">Контакти</a>
-            </nav>
-            <div class="nav-actions">
-                <a href="favourites.html" class="favourites" aria-label="Збережені">♡</a>
-                <a href="cart.html" class="cart-link" aria-label="Кошик">🛒 <span class="cart-count">0</span></a>
-                <a href="login.html" class="login-btn">Увійти</a>
-            </div>
+      <div class="container nav-content">
+        <a href="index.html" class="logo">АВТО З ПРОБІГОМ</a>
+        <nav class="nav-links" aria-label="Основна навігація">
+          <a href="index.html">Головна</a>
+          <a href="cars.html">Автомобілі</a>
+          <a href="finance.html">Фінансування</a>
+          <a href="about.html">Про нас</a>
+          <a href="contact.html">Контакти</a>
+        </nav>
+        <div class="nav-actions">
+          <a href="favourites.html" class="favourites" aria-label="Збережені">♡</a>
+          <a href="cart.html" class="cart-link">Кошик <span class="cart-count">0</span></a>
+          <a href="login.html" class="login-btn">Увійти</a>
         </div>
+      </div>
     </header>
 
     <main class="saved-page">
-        <section class="saved-intro">
-            <div class="container saved-intro-grid">
-                <div>
-                    <span class="section-label">Особиста добірка</span>
-                    <h1>Автомобілі, до яких хочеться повернутися</h1>
-                </div>
-                <div class="saved-intro-note">
-                    <p>Зберігайте цікаві варіанти тут, а потім спокійно порівнюйте їх без десятків відкритих вкладок.</p>
-                    <strong id="favourites-count">0 автомобілів</strong>
-                </div>
-            </div>
-        </section>
-        <section class="saved-list">
-            <div class="container">
-                <div id="empty-favourites" class="empty-state">
-                    <span>Поки що порожньо</span>
-                    <h2>Почніть із одного автомобіля</h2>
-                    <p>Натисніть на серце в каталозі — обраний варіант залишиться у цій добірці.</p>
-                    <a href="cars.html" class="btn-primary">Перейти до каталогу</a>
-                </div>
-                <div id="favourites-grid" class="saved-grid"></div>
-            </div>
-        </section>
+      <section class="saved-intro">
+        <div class="container saved-intro-grid">
+          <div>
+            <span class="section-label">Збережені</span>
+            <h1>Збережені автомобілі</h1>
+          </div>
+          <div class="saved-intro-note">
+            <p>Додавайте сюди цікаві автомобілі, щоб пізніше порівняти їх на одній сторінці.</p>
+            <strong id="favourites-count">0 автомобілів</strong>
+          </div>
+        </div>
+      </section>
+      <section class="saved-list">
+        <div class="container">
+          <div id="empty-favourites" class="empty-state">
+            <span>Поки що порожньо</span>
+            <h2>Тут поки порожньо</h2>
+            <p>Натисніть на серце в каталозі. Автомобіль з’явиться на цій сторінці.</p>
+            <a href="cars.html" class="btn-primary">Перейти до каталогу</a>
+          </div>
+          <div id="favourites-grid" class="saved-grid"></div>
+        </div>
+      </section>
     </main>
 
-    <script src="js/cars.js"></script>
+    <footer class="footer">
+      <div class="container">
+        <div class="footer-content">
+          <div class="footer-brand">
+            <a href="index.html" class="logo">АВТО З ПРОБІГОМ</a>
+            <p>Автомобілі різного віку й бюджету.</p>
+          </div>
+          <div class="footer-column">
+            <h4>Навігація</h4>
+            <a href="index.html">Головна</a><a href="cars.html">Автомобілі</a><a href="finance.html">Фінансування</a>
+          </div>
+          <div class="footer-column">
+            <h4>Авто з пробігом</h4>
+            <a href="about.html">Про нас</a><a href="contact.html">Контакти</a><a href="favourites.html">Збережені</a>
+          </div>
+          <div class="footer-column">
+            <h4>Покупцеві</h4>
+            <a href="cart.html">Кошик</a><a href="login.html" class="footer-login-link">Увійти</a>
+          </div>
+        </div>
+        <div class="footer-bottom"><span>© 2026 Авто з пробігом</span><span>Демонстраційний вебсайт</span></div>
+      </div>
+    </footer>
+
+    <script src="js/cars.js?v=5"></script>
     <script src="js/main.js"></script>
     <script src="js/favourites.js"></script>
-</body>
+  </body>
 </html>
-
